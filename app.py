@@ -40,18 +40,15 @@ db_path = os.path.join(app.instance_path, "upajinfo.db")
 # app.config["SQLALCHEMY_DATABASE_URI"] = (
 #     "sqlite:///" + db_path
 # )
-database_url = os.getenv("DATABASE_URL")
 
-if not database_url:
-    raise RuntimeError("DATABASE_URL is not configured")
+# Construct the SQLAlchemy connection string
 
-app.config["SQLALCHEMY_DATABASE_URI"] = database_url
+# Create the SQLAlchemy engine
 
-app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
-app.config["JWT_SECRET_KEY"] = os.environ.get(
-    "JWT_SECRET_KEY",
-    "dev-only-change-this-secret"
-)
+
+load_dotenv(Path(__file__).resolve().parent / ".env.backend")
+
+app.config["SQLALCHEMY_DATABASE_URI"] = os.getenv("DATABASE_URL")
 
 jwt = JWTManager(app)
 
