@@ -1,0 +1,247 @@
+.appinfo-page {
+  min-height: 100vh;
+  padding: clamp(20px, 5vw, 56px) 16px;
+  background:
+    radial-gradient(ellipse at 15% 20%, rgba(116, 159, 111, 0.12), transparent 34%),
+    #edf1e9;
+  color: #1b3024;
+  font-family: system-ui, "Noto Sans Devanagari", "Hind", sans-serif;
+}
+
+.appinfo-document {
+  position: relative;
+  isolation: isolate;
+  max-width: 800px;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid #c9d5c6;
+  border-radius: 20px;
+  background:
+    repeating-linear-gradient(
+      135deg,
+      rgba(31, 93, 58, 0.025) 0,
+      rgba(31, 93, 58, 0.025) 1px,
+      transparent 1px,
+      transparent 9px
+    ),
+    #fbfcf8;
+  box-shadow: 0 24px 60px rgba(28, 57, 38, 0.14);
+}
+
+.appinfo-document::before {
+  position: absolute;
+  z-index: -1;
+  top: 36%;
+  right: -72px;
+  width: 280px;
+  height: 280px;
+  border: 1px solid rgba(31, 93, 58, 0.08);
+  border-radius: 50%;
+  box-shadow: 0 0 0 18px rgba(31, 93, 58, 0.025), 0 0 0 38px rgba(31, 93, 58, 0.02);
+  content: "";
+}
+
+.appinfo-header {
+  position: relative;
+  padding: 36px 32px 28px;
+  border-bottom: 1px solid #d5dfd1;
+  background: linear-gradient(120deg, rgba(224, 236, 220, 0.88), rgba(247, 249, 242, 0.94));
+  text-align: center;
+}
+
+.appinfo-home {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 7px 12px;
+  border: 1px solid #bdd0bb;
+  border-radius: 999px;
+  background: #fbfcf8;
+  color: #1f5d3a;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.appinfo-home:hover {
+  background: #1f5d3a;
+  color: #ffffff;
+}
+
+.appinfo-emblem {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 14px;
+  place-items: center;
+  border: 2px solid #1f5d3a;
+  border-radius: 50%;
+  color: #1f5d3a;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.appinfo-kicker,
+.appinfo-section-number,
+.appinfo-document-label,
+.appinfo-footer span:last-child {
+  color: #53705a;
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.13em;
+}
+
+.appinfo-kicker {
+  margin: 0 0 8px;
+}
+
+.appinfo-header h1 {
+  margin: 0;
+  color: #183c27;
+  font-size: clamp(2rem, 6vw, 3rem);
+  line-height: 1.15;
+}
+
+.appinfo-header h1 span {
+  color: #287044;
+}
+
+.appinfo-tagline {
+  margin: 12px 0 0;
+  color: #4c6251;
+  font-size: clamp(0.9rem, 2.8vw, 1.05rem);
+}
+
+.appinfo-document-label {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 6px 12px;
+  border: 1px solid #bdd0bb;
+  border-radius: 4px;
+}
+
+.appinfo-content {
+  display: grid;
+  gap: 0;
+  padding: 8px 32px;
+}
+
+.appinfo-section {
+  padding: 24px 0;
+  border-bottom: 1px solid #dce4d9;
+}
+
+.appinfo-section:last-child {
+  border-bottom: 0;
+}
+
+.appinfo-section-number {
+  margin: 0 0 6px;
+}
+
+.appinfo-section h2 {
+  margin: 0 0 12px;
+  color: #1f5d3a;
+  font-size: 1.35rem;
+}
+
+.appinfo-section p:not(.appinfo-section-number) {
+  max-width: 68ch;
+  margin: 0 0 10px;
+  color: #33483a;
+  line-height: 1.8;
+}
+
+.appinfo-section p:last-child {
+  margin-bottom: 0;
+}
+
+.appinfo-benefits {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.appinfo-benefits li {
+  position: relative;
+  padding-left: 26px;
+  color: #33483a;
+  line-height: 1.65;
+}
+
+.appinfo-benefits li::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: #287044;
+  content: "✓";
+  font-weight: 800;
+}
+
+.appinfo-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 32px;
+  border-top: 1px solid #d5dfd1;
+  background: rgba(224, 236, 220, 0.58);
+  color: #31503a;
+}
+
+.appinfo-footer strong {
+  font-size: 0.92rem;
+  letter-spacing: 0.12em;
+}
+
+.appinfo-footer span:nth-child(2) {
+  color: #536a58;
+  font-size: 0.9rem;
+}
+
+.appinfo-footer span:last-child {
+  font-size: 0.62rem;
+  text-align: right;
+}
+
+.appinfo-machine-line {
+  overflow: hidden;
+  padding: 10px 24px;
+  border-top: 1px dashed #cbd7c8;
+  color: #7b8d7c;
+  font-family: "Courier New", monospace;
+  font-size: clamp(0.6rem, 2.6vw, 0.8rem);
+  letter-spacing: 0.12em;
+  text-align: center;
+  white-space: nowrap;
+}
+
+@media (max-width: 560px) {
+  .appinfo-document {
+    border-radius: 14px;
+  }
+
+  .appinfo-header {
+    padding: 28px 20px 22px;
+  }
+
+  .appinfo-content {
+    padding: 4px 20px;
+  }
+
+  .appinfo-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 16px 20px;
+  }
+
+  .appinfo-footer span:last-child {
+    text-align: left;
+  }
+}

@@ -1,0 +1,323 @@
+:root {
+  --bg: #f3f6f1;
+  --surface: #ffffff;
+  --ink: #16241b;
+  --muted: #5a6b5f;
+  --line: #d8e1d6;
+  --brand: #1f5d3a;
+  --brand-ink: #ffffff;
+  --chip: #e4ece1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, "Noto Sans Devanagari", "Hind", sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.header {
+  background:
+    linear-gradient(rgba(22, 56, 35, 0.72), rgba(22, 56, 35, 0.72)),
+    url("/nav.png") center / cover no-repeat;
+  color: var(--brand-ink);
+  padding: 24px 16px;
+}
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.brand {
+  text-align: left;
+}
+.header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+.header p {
+  margin: 4px 0 0;
+  opacity: 0.9;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.nav-link,
+.logout-button {
+  color: var(--brand-ink);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.nav-link:hover,
+.nav-link.active,
+.logout-button:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.35);
+}
+.logout-button {
+  border-color: rgba(255, 255, 255, 0.55);
+}
+.nav-link.login-nav-button,
+.nav-link.login-nav-button.active {
+  color: var(--brand);
+  background: #ffffff;
+  border-color: #ffffff;
+}
+.nav-link.login-nav-button:hover {
+  color: var(--brand);
+  background: #f3f6f1;
+  border-color: #f3f6f1;
+}
+.chats-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+@media (max-width: 640px) {
+  .header {
+    background:
+      linear-gradient(rgba(22, 56, 35, 0.72), rgba(22, 56, 35, 0.72)),
+      url("/navphone.png") center / cover no-repeat;
+    min-height: 190px;
+    padding: 18px 12px;
+  }
+  .header-inner {
+    align-items: center;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .brand {
+    width: 100%;
+    text-align: center;
+  }
+  .brand h1 {
+    font-size: 1.5rem;
+  }
+  .navbar {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+  }
+  .nav-link,
+  .logout-button {
+    padding: 6px 7px;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin: 24px 0 12px;
+}
+
+.distance-filter {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.distance-filter-label {
+  font-weight: 600;
+}
+
+.distance-filter-button {
+  color: var(--brand);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.distance-filter-button[aria-pressed="true"] {
+  color: var(--brand-ink);
+  background: var(--brand);
+  border-color: var(--brand);
+}
+
+.distance-filter-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.distance-filter-help {
+  color: var(--muted);
+  margin: 0 0 16px;
+  font-size: 0.9rem;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.filter {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px;
+}
+.filter label {
+  display: block;
+  margin-bottom: 8px;
+}
+.filter strong {
+  color: var(--brand);
+}
+.filter input[type="range"] {
+  width: 100%;
+  accent-color: var(--brand);
+}
+
+/* फ़ोन पर 1 कॉलम, बड़ी स्क्रीन पर अपने-आप 2-3 कॉलम */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px;
+}
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+.card h3 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+.price {
+  margin: 0;
+  font-weight: 700;
+  color: var(--brand);
+  font-size: 1.3rem;
+}
+.price span {
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+.meta {
+  margin: 4px 0;
+  color: var(--muted);
+}
+.badge {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 2px 10px;
+  border-radius: 99px;
+  background: var(--chip);
+  color: var(--brand);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.chat-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  margin-left: 8px;
+  min-height: 34px;
+  padding: 6px 10px;
+  border: 1px solid var(--brand);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--brand);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  box-shadow: 0 2px 7px rgba(31, 93, 58, 0.08);
+  transition:
+    background-color 160ms ease,
+    color 160ms ease,
+    border-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.chat-button:hover:not(:disabled) {
+  background: var(--brand);
+  color: var(--brand-ink);
+  box-shadow: 0 3px 9px rgba(31, 93, 58, 0.18);
+}
+
+.chat-button:active:not(:disabled) {
+  background: #174b2e;
+  border-color: #174b2e;
+}
+
+.chat-button:focus-visible {
+  outline: 3px solid rgba(31, 93, 58, 0.18);
+  outline-offset: 2px;
+}
+
+.chat-button:disabled {
+  border-color: var(--line);
+  background: #edf1eb;
+  color: #89958c;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.empty {
+  color: var(--muted);
+  border: 2px dashed var(--line);
+  border-radius: 14px;
+  padding: 24px;
+  text-align: center;
+}
+
+.mission {
+  margin-top: 32px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 8px 20px 16px;
+}
+
+.footer {
+  text-align: center;
+  color: var(--muted);
+  padding: 16px;
+  border-top: 1px solid var(--line);
+}

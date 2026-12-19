@@ -1,0 +1,35 @@
+#google_translate_element {
+  display: none;
+}
+
+.language-toggle {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 9999;
+  min-width: 52px;
+  height: 52px;
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  background: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 8px 24px rgba(22, 36, 27, 0.28);
+  cursor: pointer;
+  font: 700 0.9rem system-ui, "Noto Sans Devanagari", sans-serif;
+}
+
+.goog-te-banner-frame,
+.goog-te-balloon-frame {
+  display: none !important;
+}
+
+body {
+  top: 0 !important;
+}
+
+@media (max-width: 640px) {
+  .language-toggle {
+    right: 12px;
+    bottom: 12px;
+  }
+}

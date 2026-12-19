@@ -1,0 +1,132 @@
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px 16px;
+}
+
+.login-card {
+  width: min(100%, 440px);
+  padding: 32px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(22, 36, 27, 0.08);
+}
+
+.login-brand {
+  color: var(--brand);
+  font-size: 1.15rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.login-card h1 {
+  margin: 20px 0 4px;
+  font-size: 1.6rem;
+}
+
+.login-subtitle {
+  margin: 0 0 24px;
+  color: var(--muted);
+}
+
+.login-form {
+  display: grid;
+  gap: 10px;
+}
+
+.login-form label {
+  margin-top: 6px;
+  font-weight: 600;
+}
+
+.login-form input,
+.login-form select,
+.login-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+
+.login-form input:focus,
+.login-form select:focus,
+.login-form textarea:focus {
+  border-color: var(--brand);
+  outline: 2px solid rgba(31, 93, 58, 0.16);
+}
+
+.login-form textarea {
+  resize: vertical;
+}
+
+.login-form button {
+  margin-top: 12px;
+  padding: 12px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--brand);
+  color: var(--brand-ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.login-form button:hover {
+  background: #174a2e;
+}
+
+.login-message {
+  margin: 4px 0 0;
+  color: #8a4b08;
+  font-size: 0.95rem;
+}
+
+.login-register {
+  margin: 22px 0 8px;
+  text-align: center;
+}
+
+.login-register a,
+.login-home {
+  color: var(--brand);
+  font-weight: 600;
+}
+
+.login-home {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 24px 20px;
+  }
+}
+
+.login-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 20px 0;
+  color: #777;
+}
+
+.login-divider::before,
+.login-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #ddd;
+}
+
+.google-login {
+  display: flex;
+  justify-content: center;
+  margin: 16px 0;
+}
