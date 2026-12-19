@@ -176,6 +176,7 @@ export default function App() {
   const [products, setProducts] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const [showTestingNotice, setShowTestingNotice] = useState(true);
 
   const navigate = useNavigate();
 
@@ -353,6 +354,29 @@ export default function App() {
 
   return (
     <div className="page">
+
+      {showTestingNotice && (
+        <aside className="testing-notice notranslate" translate="no" role="status">
+          <div>
+            <p lang="hi">
+              यह वेबसाइट अभी परीक्षण और विकास के चरण में है। इसका उपयोग करते समय
+              कुछ त्रुटियाँ आ सकती हैं।
+            </p>
+            <p lang="en">
+              This website is currently in the testing and development phase.
+              You may encounter errors while using it.
+            </p>
+          </div>
+          <button
+            type="button"
+            className="testing-notice-close"
+            onClick={() => setShowTestingNotice(false)}
+            aria-label="Close notice / सूचना बंद करें"
+          >
+            ×
+          </button>
+        </aside>
+      )}
 
       <header className="header">
         <div className="header-inner">

@@ -22,6 +22,50 @@ body {
   line-height: 1.5;
 }
 
+.testing-notice {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px max(16px, calc((100% - 1068px) / 2));
+  border-bottom: 1px solid #d5bd71;
+  background: #fff7d9;
+  color: #453b1c;
+  font-size: 0.92rem;
+}
+
+.testing-notice p {
+  margin: 0;
+}
+
+.testing-notice p + p {
+  margin-top: 4px;
+}
+
+.testing-notice-close {
+  flex: 0 0 auto;
+  width: 30px;
+  height: 30px;
+  border: 1px solid rgba(69, 59, 28, 0.28);
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.testing-notice-close:hover {
+  background: rgba(69, 59, 28, 0.08);
+}
+
+.testing-notice-close:focus-visible {
+  outline: 3px solid rgba(69, 59, 28, 0.3);
+  outline-offset: 2px;
+}
+
 .header {
   background:
     linear-gradient(rgba(22, 56, 35, 0.72), rgba(22, 56, 35, 0.72)),

@@ -36,9 +36,16 @@ os.makedirs(app.instance_path, exist_ok=True)
 # Database configuration
 db_path = os.path.join(app.instance_path, "upajinfo.db")
 
-app.config["SQLALCHEMY_DATABASE_URI"] = (
-    "sqlite:///" + db_path
-)
+
+# app.config["SQLALCHEMY_DATABASE_URI"] = (
+#     "sqlite:///" + db_path
+# )
+database_url = os.getenv("DATABASE_URL")
+
+if not database_url:
+    raise RuntimeError("DATABASE_URL is not configured")
+
+app.config["SQLALCHEMY_DATABASE_URI"] = database_url
 
 app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
 app.config["JWT_SECRET_KEY"] = os.environ.get(
