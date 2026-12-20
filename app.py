@@ -50,6 +50,15 @@ load_dotenv(Path(__file__).resolve().parent / ".env.backend")
 
 app.config["SQLALCHEMY_DATABASE_URI"] = os.getenv("DATABASE_URL")
 
+jwt_secret_key = os.getenv("JWT_SECRET_KEY")
+if not jwt_secret_key:
+    jwt_secret_key = secrets.token_urlsafe(32)
+    app.logger.warning(
+        "JWT_SECRET_KEY is not configured; using an ephemeral key. "
+        "Configure JWT_SECRET_KEY to keep tokens valid across restarts."
+    )
+app.config["JWT_SECRET_KEY"] = jwt_secret_key
+
 jwt = JWTManager(app)
 
 # Initialize extensions
