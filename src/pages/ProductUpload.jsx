@@ -247,7 +247,7 @@ export default function ProductUpload() {
     <main className="product-page">
       <header className="product-page-header">
         <div>
-          <Link className="product-brand" to="/">UpajInfo</Link>
+          <Link className="product-brand" to="/">Baajro</Link>
           <h1>Upload Product</h1>
           <p>अपनी फसल की जानकारी खरीदारों के साथ साझा करें।</p>
         </div>

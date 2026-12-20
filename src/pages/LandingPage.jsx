@@ -382,7 +382,7 @@ export default function App() {
         <div className="header-inner">
 
           <div className="brand">
-            <h1>UpajInfo</h1>
+            <h1>Baajro</h1>
             <p>गाँव की अपनी मंडी</p>
           </div>
 
@@ -525,7 +525,7 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        © UpajInfo
+        © Baajro
       </footer>
 
     </div>

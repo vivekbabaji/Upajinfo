@@ -12,8 +12,8 @@ export default function About() {
             ← Home
           </Link>
           <div className="appinfo-emblem" aria-hidden="true">U</div>
-          <p className="appinfo-kicker">UPAJINFO · PLATFORM PROFILE</p>
-          <h1>About <span>Upaj Info</span></h1>
+          <p className="appinfo-kicker">Baajro · PLATFORM PROFILE</p>
+          <h1>About <span>Baajro</span></h1>
           <p className="appinfo-tagline">
             Know What’s Grown Around You. Buy Local. Grow Together.
           </p>
@@ -28,7 +28,7 @@ export default function About() {
             <h2>हमारे बारे में</h2>
 
             <p>
-              Upaj Info का उद्देश्य स्थानीय स्तर पर उगाई जाने वाली फसलों
+              Baajro का उद्देश्य स्थानीय स्तर पर उगाई जाने वाली फसलों
               और सब्जियों की जानकारी किसानों एवं खरीदारों तक पहुँचाना है।
               हमारा प्लेटफॉर्म लोगों को यह जानने में मदद करता है कि उनके
               आसपास कौन-सी फसलें उपलब्ध हैं, किसान उन्हें किस कीमत पर
@@ -42,7 +42,7 @@ export default function About() {
             </p>
 
             <p>
-              Upaj Info किसानों और खरीदारों दोनों को अपनी उपज बेचने और
+              Baajro किसानों और खरीदारों दोनों को अपनी उपज बेचने और
               कृषि उत्पाद खरीदने के अधिक विकल्प प्रदान करेगा, जिससे
               प्रतिस्पर्धी कीमतों के माध्यम से दोनों पक्षों को उचित मूल्य
               मिल सके।
@@ -63,8 +63,8 @@ export default function About() {
           </section>
 
           <section className="appinfo-section">
-            <p className="appinfo-section-number">03 · Upaj Info क्यों?</p>
-            <h2>Upaj Info क्यों?</h2>
+            <p className="appinfo-section-number">03 · Baajro क्यों?</p>
+            <h2>Baajro क्यों?</h2>
 
             <ul className="appinfo-benefits">
               <li>अपने आसपास उपलब्ध फसलों और सब्जियों की जानकारी।</li>
@@ -81,7 +81,7 @@ export default function About() {
             <h2>About Us</h2>
 
             <p>
-              Upaj Info aims to connect farmers and buyers through information
+              Baajro aims to connect farmers and buyers through information
               about locally grown crops and vegetables. Our platform helps
               people discover what is being grown in their surrounding areas,
               where it is available, and at what price farmers are willing
@@ -95,7 +95,7 @@ export default function About() {
             </p>
 
             <p>
-              Upaj Info provides both farmers and buyers with more options
+              Baajro provides both farmers and buyers with more options
               to sell and purchase agricultural products, encouraging
               competitive pricing and fair value for everyone.
             </p>
@@ -115,8 +115,8 @@ export default function About() {
           </section>
 
           <section className="appinfo-section">
-            <p className="appinfo-section-number">06 · WHY UPAJ INFO</p>
-            <h2>Why Upaj Info?</h2>
+            <p className="appinfo-section-number">06 · WHY Baajro</p>
+            <h2>Why Baajro?</h2>
 
             <ul className="appinfo-benefits">
               <li>Discover crops and vegetables available in nearby areas.</li>
@@ -130,16 +130,16 @@ export default function About() {
         </div>
 
         <footer className="appinfo-footer">
-          <strong>UPAJINFO</strong>
+          <strong>Baajro</strong>
           <span>स्थानीय उपज · बेहतर जुड़ाव</span>
           <span>LOCAL PRODUCE · BETTER CONNECTIONS</span>
         </footer>
 
         <div
           className="appinfo-machine-line"
-          aria-label="UpajInfo platform profile"
+          aria-label="Baajro platform profile"
         >
-          UPAJINFO &lt;&lt;  LOCAL GROWERS
+          Baajro &lt;&lt;  LOCAL GROWERS
         </div>
 
       </article>

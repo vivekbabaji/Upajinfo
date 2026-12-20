@@ -148,7 +148,7 @@ export default function AdminDashboard() {
     <main className="admin-page">
       <header className="admin-header">
         <div>
-          <Link className="admin-brand" to="/">UpajInfo</Link>
+          <Link className="admin-brand" to="/">Baajro</Link>
           <h1>Admin Dashboard</h1>
           <p>Product listings का overview और management।</p>
         </div>
