@@ -93,7 +93,7 @@ const handleDelete = async (productId) => {
 
       <header className="product-page-header">
         <div>
-          <Link className="product-brand" to="/">Baajro</Link>
+          <Link className="product-brand" to="/">UpajInfo</Link>
           <h1>Your Products</h1>
           <p>आपके द्वारा upload किए गए products।</p>
         </div>
