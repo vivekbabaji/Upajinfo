@@ -129,7 +129,7 @@ class Product(db.Model):
 
 
 from datetime import datetime, timezone
-from sqlalchemy import CheckConstraint, UniqueConstraint
+from sqlalchemy import CheckConstraint, UniqueConstraint, text
 
 class Conversation(db.Model):
     __tablename__ = "conversations"
@@ -191,6 +191,25 @@ class Message(db.Model):
         default=False,
         nullable=False
     )
+
+
+@app.route("/health", methods=["GET"])
+def health_check():
+    try:
+        with db.engine.connect() as connection:
+            connection.execute(text("SELECT 1"))
+    except Exception:
+        app.logger.exception("Health check failed")
+        return jsonify({
+            "status": "unhealthy",
+            "database": "unavailable"
+        }), 503
+
+    return jsonify({
+        "status": "healthy",
+        "database": "ok"
+    }), 200
+
 
 # Registration API
 @app.route("/api/auth/register", methods=["POST"])
